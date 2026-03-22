@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project models and analyzes the operation of an ice cream shop (**L’Gelato**) using **discrete-event simulation** in Simul8.
+This project models and analyzes the operation of an ice cream shop (**L'Gelato**) using **discrete-event simulation** in Simul8.
 
 The goal is to evaluate system performance, identify inefficiencies, and propose improved configurations of resources and service structure.
 
